@@ -22,6 +22,8 @@ fun KotlinNativeTarget.treesitterJava() {
 
         onlyIf { HostManager().isEnabled(konanTarget) }
 
+        dependsOn("downloadKotlinNativeDistribution")
+
         val konanHome = project.extra["konanHome"] as String
         inputs.property("konanHome", konanHome)
         inputs.file(grammarDir.resolve("CMakeLists.txt"))
