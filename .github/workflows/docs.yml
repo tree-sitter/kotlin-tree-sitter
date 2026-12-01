@@ -45,7 +45,7 @@ jobs:
             gradle/libs.versions.toml
             gradle/wrapper/gradle-wrapper.properties
       - name: Set up CMake & Ninja
-        uses: lukka/get-cmake@v4.5.0
+        uses: lukka/get-cmake@v4.5.1
       - name: Cache Kotlin/Native dependencies
         uses: actions/cache@v6
         with:

@@ -82,7 +82,7 @@ jobs:
             gradle/libs.versions.toml
             gradle/wrapper/gradle-wrapper.properties
       - name: Set up CMake & Ninja
-        uses: lukka/get-cmake@v4.5.0
+        uses: lukka/get-cmake@v4.5.1
       - name: Set up MSVC
         uses: ilammy/msvc-dev-cmd@v1
         if: startsWith(matrix.os, 'windows') && matrix.platform == 'JVM'
