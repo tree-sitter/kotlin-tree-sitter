@@ -60,8 +60,8 @@ jobs:
         working-directory: ktreesitter
         run: >-
           cmake -B .cxx/build ${{matrix.cmake_args}} -G Ninja
-          -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_INSTALL_PREFIX=.cxx/dist
-          -DCMAKE_INSTALL_${{env.DIR_TYPE}}DIR=lib/${{matrix.platform}}/${{matrix.arch}}
+          "-DCMAKE_BUILD_TYPE=RelWithDebInfo" "-DCMAKE_INSTALL_PREFIX=.cxx/dist"
+          "-DCMAKE_INSTALL_${{env.DIR_TYPE}}DIR=lib/${{matrix.platform}}/${{matrix.arch}}"
         env:
           DIR_TYPE: ${{matrix.platform == 'windows' && 'BIN' || 'LIB'}}
       - name: Build JNI library
