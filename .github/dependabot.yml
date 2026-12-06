@@ -12,6 +12,8 @@ updates:
     groups:
       actions:
         patterns: ["*"]
+        exclude-patterns:
+          - lukka/get-cmake
 
   - package-ecosystem: gitsubmodule
     directory: /
@@ -40,3 +42,4 @@ updates:
         patterns: ["*"]
         exclude-patterns:
           - android-gradle
+          - gradle-wrapper

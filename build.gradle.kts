@@ -18,6 +18,6 @@ subprojects {
 }
 
 tasks.wrapper {
-    gradleVersion = "9.9.1"
+    gradleVersion = "9.9.3"
     distributionType = Wrapper.DistributionType.BIN
 }
