@@ -1,8 +1,8 @@
 [versions]
-kotlin-stdlib = "2.4.21"
+kotlin-stdlib = "2.5.0"
 android-gradle = {strictly = "9.1.1"}
 kotest = "6.2.7"
-dokka = "2.3.0"
+dokka = "2.3.1"
 
 [libraries]
 kotlin-stdlib = { module = "org.jetbrains.kotlin:kotlin-stdlib", version.ref = "kotlin-stdlib" }
@@ -20,7 +20,7 @@ kotlin-mpp = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin-
 # TODO: replace with com.android.kotlin.multiplatform.library
 android-library = { id = "com.android.library", version.ref = "android-gradle" }
 kotest = { id = "io.kotest", version.ref = "kotest" }
-ksp = { id = "com.google.devtools.ksp", version = "2.3.14" }
+ksp = { id = "com.google.devtools.ksp", version = "2.3.15" }
 dokka = { id = "org.jetbrains.dokka", version.ref = "dokka" }
 
 [bundles]
